@@ -3,6 +3,24 @@
   "items": [
     {
       "title": "No title",
+      "link": "https://doi.org/10.1002/col.v52.1",
+      "published": "2027-01",
+      "description": ""
+    },
+    {
+      "title": "Issue Information",
+      "link": "https://doi.org/10.1002/col.70095",
+      "published": "2026-11-29",
+      "description": ""
+    },
+    {
+      "title": "Fundamental Saturation Scale (\n                    <scp>FSS</scp>\n                    )",
+      "link": "https://doi.org/10.1002/col.70151",
+      "published": "2026-11-29",
+      "description": ""
+    },
+    {
+      "title": "No title",
       "link": "https://doi.org/10.1002/col.v51.6",
       "published": "2026-11",
       "description": ""
@@ -42,25 +60,7 @@
       "link": "https://doi.org/10.1002/col.70137",
       "published": "2026-10-19",
       "description": ""
-    },
-    {
-      "title": "Chanel's Lipsticks Color Trend Evolution From 1960 Until Today",
-      "link": "https://doi.org/10.1002/col.70139",
-      "published": "2026-10-16",
-      "description": ""
-    },
-    {
-      "title": "Color Matching and Observer Metamerism Across Displays With Narrow‐Band Primaries and Color Gamuts Approaching Rec. 2020",
-      "link": "https://doi.org/10.1002/col.70136",
-      "published": "2026-10-14",
-      "description": ""
-    },
-    {
-      "title": "Yellow in Color Naming and Matching: Lexical Concentration and Local Convergence in Delayed Matching",
-      "link": "https://doi.org/10.1002/col.70135",
-      "published": "2026-10-14",
-      "description": ""
     }
   ],
-  "updated": "2026-11-29T17:17:43Z"
+  "updated": "2026-11-30T21:47:03Z"
 }
