@@ -2,6 +2,12 @@
   "journal": "Coloration Technology",
   "items": [
     {
+      "title": "Study on low‐temperature dyeing of wool pretreated with ammonia/salt system using Pu‐erh tea extract",
+      "link": "https://doi.org/10.1111/cote.70132",
+      "published": "2026-12-02",
+      "description": ""
+    },
+    {
       "title": "No title",
       "link": "https://doi.org/10.1111/cote.v142.6",
       "published": "2026-12",
@@ -54,13 +60,7 @@
       "link": "https://doi.org/10.1111/cote.70123",
       "published": "2026-11-02",
       "description": ""
-    },
-    {
-      "title": "Ostwald color solid constructed by blending eight primary‐color fibres and its color prediction system",
-      "link": "https://doi.org/10.1111/cote.70116",
-      "published": "2026-11-02",
-      "description": ""
     }
   ],
-  "updated": "2026-12-02T06:18:05Z"
+  "updated": "2026-12-03T10:48:56Z"
 }
