@@ -2,6 +2,18 @@
   "journal": "Coloration Technology",
   "items": [
     {
+      "title": "Alkali‐triggered in situ polymerisation and covalent fixation of\n                    <i>Apocynum venetum</i>\n                    polyphenols for mordant‐free coloration and functionalisation of wool",
+      "link": "https://doi.org/10.1111/cote.70130",
+      "published": "2026-12-03",
+      "description": ""
+    },
+    {
+      "title": "Eco‐friendly and high‐efficiency extraction of colorant from\n                    <i>Persea americana</i>\n                    seeds: Stepwise optimisation of extraction and oxidation processes",
+      "link": "https://doi.org/10.1111/cote.70129",
+      "published": "2026-12-03",
+      "description": ""
+    },
+    {
       "title": "Study on low‐temperature dyeing of wool pretreated with ammonia/salt system using Pu‐erh tea extract",
       "link": "https://doi.org/10.1111/cote.70132",
       "published": "2026-12-02",
@@ -48,19 +60,7 @@
       "link": "https://doi.org/10.1111/cote.70119",
       "published": "2026-11-11",
       "description": ""
-    },
-    {
-      "title": "Issue Information",
-      "link": "https://doi.org/10.1111/cote.70084",
-      "published": "2026-11-08",
-      "description": ""
-    },
-    {
-      "title": "Spectral reflectance reconstruction via extreme learning machine: Cross‐dataset evaluation and generalisation analysis",
-      "link": "https://doi.org/10.1111/cote.70123",
-      "published": "2026-11-02",
-      "description": ""
     }
   ],
-  "updated": "2026-12-03T10:48:56Z"
+  "updated": "2026-12-04T17:32:09Z"
 }
