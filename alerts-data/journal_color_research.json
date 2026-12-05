@@ -8,6 +8,12 @@
       "description": ""
     },
     {
+      "title": "Physiologically Relevant Metrics for Evaluating Photoreceptor Signal Reproduction in Visual Displays",
+      "link": "https://doi.org/10.1002/col.70150",
+      "published": "2026-12-04",
+      "description": ""
+    },
+    {
       "title": "Issue Information",
       "link": "https://doi.org/10.1002/col.70095",
       "published": "2026-11-29",
@@ -54,13 +60,7 @@
       "link": "https://doi.org/10.1002/col.70138",
       "published": "2026-10-19",
       "description": ""
-    },
-    {
-      "title": "Physically‐Constrained Diagonal Manifolds for Cross‐Sensor Color Constancy",
-      "link": "https://doi.org/10.1002/col.70137",
-      "published": "2026-10-19",
-      "description": ""
     }
   ],
-  "updated": "2026-12-04T17:32:09Z"
+  "updated": "2026-12-05T17:36:18Z"
 }
