@@ -2,6 +2,12 @@
   "journal": "Coloration Technology",
   "items": [
     {
+      "title": "Study on the dyeing performance of\n                    <scp>Kunlun Snow Chrysanthemum</scp>\n                    on polyester/cotton blended fabrics",
+      "link": "https://doi.org/10.1111/cote.70135",
+      "published": "2026-12-10",
+      "description": ""
+    },
+    {
       "title": "Combined effects of Zhuzgin and oak bark extracts on the colouration and rubbing fastness of footwear textiles",
       "link": "https://doi.org/10.1111/cote.70131",
       "published": "2026-12-08",
@@ -54,13 +60,7 @@
       "link": "https://doi.org/10.1111/cote.70120",
       "published": "2026-11-17",
       "description": ""
-    },
-    {
-      "title": "The plasticisation model of dye diffusion: Part 11",
-      "link": "https://doi.org/10.1111/cote.70118",
-      "published": "2026-11-13",
-      "description": ""
     }
   ],
-  "updated": "2026-12-09T23:45:51Z"
+  "updated": "2026-12-11T02:10:09Z"
 }
