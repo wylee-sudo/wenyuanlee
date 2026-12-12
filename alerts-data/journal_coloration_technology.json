@@ -2,6 +2,12 @@
   "journal": "Coloration Technology",
   "items": [
     {
+      "title": "Data‐driven defect rate prediction and process‐condition optimization for industrial dyeing processes",
+      "link": "https://doi.org/10.1111/cote.70126",
+      "published": "2026-12-10",
+      "description": ""
+    },
+    {
       "title": "Study on the dyeing performance of\n                    <scp>Kunlun Snow Chrysanthemum</scp>\n                    on polyester/cotton blended fabrics",
       "link": "https://doi.org/10.1111/cote.70135",
       "published": "2026-12-10",
@@ -54,13 +60,7 @@
       "link": "https://doi.org/10.1111/cote.70125",
       "published": "2026-11-24",
       "description": ""
-    },
-    {
-      "title": "A focused convolutional colour fabric defect detection network based on adaptive memory fusion",
-      "link": "https://doi.org/10.1111/cote.70120",
-      "published": "2026-11-17",
-      "description": ""
     }
   ],
-  "updated": "2026-12-11T02:10:09Z"
+  "updated": "2026-12-12T01:59:03Z"
 }
