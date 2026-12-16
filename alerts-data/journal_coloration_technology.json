@@ -2,6 +2,12 @@
   "journal": "Coloration Technology",
   "items": [
     {
+      "title": "Design, synthesis and characterisation of novel benzidine‐derived monoazo disperse dyes for dyeing of synthetic and natural fibres",
+      "link": "https://doi.org/10.1111/cote.70134",
+      "published": "2026-12-15",
+      "description": ""
+    },
+    {
       "title": "Data‐driven defect rate prediction and process‐condition optimization for industrial dyeing processes",
       "link": "https://doi.org/10.1111/cote.70126",
       "published": "2026-12-10",
@@ -54,13 +60,7 @@
       "link": "https://doi.org/10.1111/cote.70127",
       "published": "2026-11-26",
       "description": ""
-    },
-    {
-      "title": "Engineered\n                    <scp>ZnS</scp>\n                    quantum dots for\n                    <scp>UV</scp>\n                    –visible dye photodegradation: Structure–property relationships, charge dynamics and design challenges",
-      "link": "https://doi.org/10.1111/cote.70125",
-      "published": "2026-11-24",
-      "description": ""
     }
   ],
-  "updated": "2026-12-15T05:52:58Z"
+  "updated": "2026-12-16T03:59:32Z"
 }
