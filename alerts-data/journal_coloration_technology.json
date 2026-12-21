@@ -2,6 +2,18 @@
   "journal": "Coloration Technology",
   "items": [
     {
+      "title": "Simultaneous colouration and multifunctional finishing of wool using curcumin with essential oils or metal acetates",
+      "link": "https://doi.org/10.1111/cote.70137",
+      "published": "2026-12-20",
+      "description": ""
+    },
+    {
+      "title": "Investigation of stink bean (\n                    <scp>\n                      <i>Parkia speciosa</i>\n                    </scp>\n                    ) for natural dyeing of silk fabric and its effect on physico‐mechanical properties and\n                    <scp>UV</scp>\n                    protection",
+      "link": "https://doi.org/10.1111/cote.70139",
+      "published": "2026-12-20",
+      "description": ""
+    },
+    {
       "title": "Design, synthesis and characterisation of novel benzidine‐derived monoazo disperse dyes for dyeing of synthetic and natural fibres",
       "link": "https://doi.org/10.1111/cote.70134",
       "published": "2026-12-15",
@@ -48,19 +60,7 @@
       "link": "https://doi.org/10.1111/cote.v142.6",
       "published": "2026-12",
       "description": ""
-    },
-    {
-      "title": "Direct‐dyeing strategy for photodynamic antibacterial cotton fabric: Optimization of singlet‐oxygen production and wearability",
-      "link": "https://doi.org/10.1111/cote.70128",
-      "published": "2026-11-26",
-      "description": ""
-    },
-    {
-      "title": "<scp>MXene</scp>\n                    /\n                    <scp>MOF</scp>\n                    composite‐decorated polyurethane foam as a robust and high‐efficiency piezo‐photocatalyst for organic dye removal",
-      "link": "https://doi.org/10.1111/cote.70127",
-      "published": "2026-11-26",
-      "description": ""
     }
   ],
-  "updated": "2026-12-20T14:57:37Z"
+  "updated": "2026-12-21T18:22:41Z"
 }
