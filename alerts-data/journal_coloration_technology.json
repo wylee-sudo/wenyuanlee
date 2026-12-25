@@ -1,5 +1,66 @@
 {
   "journal": "Coloration Technology",
-  "items": [],
-  "updated": "2026-12-24T16:00:13Z"
+  "items": [
+    {
+      "title": "Smart textiles for sweat sensing. Part 1: Greener anthocyanin extraction from yucca fruit",
+      "link": "https://doi.org/10.1111/cote.70133",
+      "published": "2026-12-23",
+      "description": ""
+    },
+    {
+      "title": "Four novel meta‐substituted heterocyclic disazo dyes: Synthesis, structural and spectroscopic characterisation and ecotoxicological evaluation in the freshwater midge\n                    <scp>\n                      <i>Chironomus riparius</i>\n                    </scp>",
+      "link": "https://doi.org/10.1111/cote.70138",
+      "published": "2026-12-21",
+      "description": ""
+    },
+    {
+      "title": "Simultaneous colouration and multifunctional finishing of wool using curcumin with essential oils or metal acetates",
+      "link": "https://doi.org/10.1111/cote.70137",
+      "published": "2026-12-20",
+      "description": ""
+    },
+    {
+      "title": "Investigation of stink bean (\n                    <scp>\n                      <i>Parkia speciosa</i>\n                    </scp>\n                    ) for natural dyeing of silk fabric and its effect on physico‐mechanical properties and\n                    <scp>UV</scp>\n                    protection",
+      "link": "https://doi.org/10.1111/cote.70139",
+      "published": "2026-12-20",
+      "description": ""
+    },
+    {
+      "title": "Design, synthesis and characterisation of novel benzidine‐derived monoazo disperse dyes for dyeing of synthetic and natural fibres",
+      "link": "https://doi.org/10.1111/cote.70134",
+      "published": "2026-12-15",
+      "description": ""
+    },
+    {
+      "title": "Data‐driven defect rate prediction and process‐condition optimization for industrial dyeing processes",
+      "link": "https://doi.org/10.1111/cote.70126",
+      "published": "2026-12-10",
+      "description": ""
+    },
+    {
+      "title": "Study on the dyeing performance of\n                    <scp>Kunlun Snow Chrysanthemum</scp>\n                    on polyester/cotton blended fabrics",
+      "link": "https://doi.org/10.1111/cote.70135",
+      "published": "2026-12-10",
+      "description": ""
+    },
+    {
+      "title": "Combined effects of Zhuzgin and oak bark extracts on the colouration and rubbing fastness of footwear textiles",
+      "link": "https://doi.org/10.1111/cote.70131",
+      "published": "2026-12-08",
+      "description": ""
+    },
+    {
+      "title": "Alkali‐triggered in situ polymerisation and covalent fixation of\n                    <i>Apocynum venetum</i>\n                    polyphenols for mordant‐free coloration and functionalisation of wool",
+      "link": "https://doi.org/10.1111/cote.70130",
+      "published": "2026-12-03",
+      "description": ""
+    },
+    {
+      "title": "Eco‐friendly and high‐efficiency extraction of colorant from\n                    <i>Persea americana</i>\n                    seeds: Stepwise optimisation of extraction and oxidation processes",
+      "link": "https://doi.org/10.1111/cote.70129",
+      "published": "2026-12-03",
+      "description": ""
+    }
+  ],
+  "updated": "2026-12-25T16:05:32Z"
 }
