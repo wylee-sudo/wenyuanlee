@@ -111,6 +111,16 @@
       gap: 10px;
       color: var(--ink);
     }
+    .home-link {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 5px 11px; margin-right: 6px;
+      border: 1px solid var(--ink); border-radius: 999px;
+      color: var(--ink); text-decoration: none;
+      font-size: 11px; letter-spacing: 0.12em; line-height: 1;
+      align-self: center; transition: background .2s, color .2s;
+    }
+    .home-link em { font-family: var(--font-display); font-style: italic; letter-spacing: 0.04em; }
+    .home-link:hover, .home-link:focus-visible { background: var(--ink); color: var(--bg); }
     .masthead-brand-zh {
       font-family: var(--font-serif-tc);
       font-weight: 900;
@@ -1628,6 +1638,7 @@
   <header class="masthead">
     <div class="masthead-inner">
       <div class="masthead-brand">
+        <a class="home-link" href="index.html" aria-label="返回首頁 / Back to home">← 首頁 <em>Home</em></a>
         <span class="masthead-brand-zh" data-site="titleZh">色彩千年史</span>
         <span class="masthead-brand-en" data-site="titleEn">A Millennium of Colour</span>
       </div>
