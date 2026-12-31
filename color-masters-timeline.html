@@ -22,8 +22,8 @@
       /* Restrained editorial accents per branch */
       --accent-trunk: #0d0d0d;
       --accent-a: #9b2c2c;
-      --accent-b: #1e4e68;
-      --accent-c: #2b593f;
+      --accent-b: #2456c4;
+      --accent-c: #c0861a;
 
       --judd-bg: #fbf6e6;
       --judd-ink: #7a5a00;
@@ -2124,8 +2124,8 @@
           '<svg class="prism-fork-svg" viewBox="0 0 1000 76" fill="none" aria-hidden="true">' +
             '<path d="M500 0 L500 28" stroke="#0d0d0d" stroke-width="1.5"/>' +
             '<path d="M500 28 C500 54, 166 24, 166 76" stroke="#9b2c2c" stroke-width="1.5"/>' +
-            '<path d="M500 28 L500 76" stroke="#1e4e68" stroke-width="1.5"/>' +
-            '<path d="M500 28 C500 54, 834 24, 834 76" stroke="#2b593f" stroke-width="1.5"/>' +
+            '<path d="M500 28 L500 76" stroke="#2456c4" stroke-width="1.5"/>' +
+            '<path d="M500 28 C500 54, 834 24, 834 76" stroke="#c0861a" stroke-width="1.5"/>' +
             '<circle cx="500" cy="28" r="4.5" fill="#0d0d0d"/>' +
           '</svg>' +
           '<div class="prism-fork-kicker">THE PRISM FORK · 1704</div>' +
@@ -2478,7 +2478,7 @@
       };
       const tickY = H - tickH + 6;
 
-      const accent = { trunk: '#111', a: '#9b2c2c', b: '#1e4e68', c: '#2b593f' };
+      const accent = { trunk: '#111', a: '#9b2c2c', b: '#2456c4', c: '#c0861a' };
       const xFork = X(1704);
       const xTrunk0 = X(960);
       const xEnd = X(2030);
@@ -2621,7 +2621,7 @@
       panel.className = 'ov-expand dir-' + dir + (cols === 2 ? ' two-col' : '');
       panel.dataset.cluster = String(id);
       panel.setAttribute('role', 'list');
-      const accent = { trunk: '#111', a: '#9b2c2c', b: '#1e4e68', c: '#2b593f' };
+      const accent = { trunk: '#111', a: '#9b2c2c', b: '#2456c4', c: '#c0861a' };
       panel.style.setProperty('--dot', accent[c.branch]);
 
       // horizontal placement: line at cluster x, list on the side with more room
